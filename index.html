@@ -1,19 +1,21 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Yuhang (Thomas) Gu — Machine Learning · Optimization · Data Science</title>
-<meta name="description" content="Yuhang (Thomas) Gu — Ph.D. in Civil Engineering from McMaster University, building machine-learning models and optimization algorithms for sequential decision-making in complex real-world systems." />
+<title>Yuhang (Thomas) Gu | Machine Learning, Optimization, Data Science</title>
+<meta name="description" content="Yuhang (Thomas) Gu holds a Ph.D. in Civil Engineering from McMaster University and builds machine-learning models and optimization algorithms for sequential decision-making in complex real-world systems." />
 <meta name="author" content="Yuhang (Thomas) Gu" />
 <meta name="robots" content="index, follow" />
 <meta name="google-site-verification" content="RaVWb3ORzv9g0SUh8zH3Z5Q0k-oGjjCQg7LYo9ntEuc" />
-<meta property="og:title" content="Yuhang (Thomas) Gu — ML · Optimization · Data Science" />
-<meta property="og:description" content="Engineering Ph.D. building and rigorously validating machine-learning models and optimization algorithms for sequential decision-making." />
+<meta property="og:title" content="Yuhang (Thomas) Gu | Machine Learning, Optimization, Data Science" />
+<meta property="og:description" content="Ph.D. in Civil Engineering. Machine-learning models and optimization algorithms for sequential decision-making, tested against established baselines." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://thomasgu1997.github.io/" />
 <meta property="og:image" content="https://thomasgu1997.github.io/assets/profile.jpg" />
-<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:card" content="summary" />
+<meta property="og:image:width" content="900" />
+<meta property="og:image:height" content="972" />
 <meta property="og:image:alt" content="Portrait of Yuhang (Thomas) Gu" />
 <meta name="theme-color" content="#f6f7fb" />
 <link rel="canonical" href="https://thomasgu1997.github.io/" />
@@ -21,170 +23,162 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235b5bf0'/%3E%3Ctext x='50%25' y='55%25' font-family='Arial,sans-serif' font-size='32' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='central'%3EYG%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
 <style>
 :root{
-  --bg:#f6f7fb; --panel:#ffffff; --panel-brd:#e6e8f2; --soft:#f1f3fa;
-  --ink:#14172b; --body:#3d4258; --muted:#5c6178; --faint:#8790a4;
-  --a1:#5b5bf0; --a2:#0e97b8;
-  --grad:linear-gradient(120deg,#6a5bf5,#22b6d6);
-  --shadow:0 10px 30px -14px rgba(24,28,58,.14);
-  --shadow-lg:0 22px 50px -22px rgba(24,28,58,.22);
+  --bg:#f6f7fb; --panel:#ffffff; --panel-brd:#dfe2ee; --soft:#eef0f7;
+  --ink:#14172b; --body:#343950; --muted:#535970; --faint:#62697f;
+  --a1:#4a4ad4; --a2:#0e97b8;
+  --grad:linear-gradient(120deg,#5546dd,#0c7f9c);
+  --shadow:0 8px 24px -16px rgba(24,28,58,.22);
+  --display:'Overpass','Source Sans 3',system-ui,sans-serif;
   --maxw:1080px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{
   margin:0; background:var(--bg); color:var(--body);
-  font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-  line-height:1.65; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  font-family:'Source Sans 3',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  font-size:1.0625rem; line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden;
 }
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background:radial-gradient(820px 460px at 88% -6%,rgba(91,91,240,.08),transparent 62%),radial-gradient(680px 480px at -6% 8%,rgba(14,151,184,.05),transparent 58%)}
-h1,h2,h3,.font-d{font-family:'Sora','Inter',sans-serif;letter-spacing:-.02em;color:var(--ink)}
+h1,h2,h3,h4{font-family:var(--display);color:var(--ink);letter-spacing:-.01em}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 
 /* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:.35s}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .25s;background:var(--bg);border-bottom:1px solid transparent}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
 .brand{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:1rem;line-height:1.3;color:var(--ink);letter-spacing:.015em}
 .brand .dot{color:var(--a1)}
 .nav-links{display:flex;gap:4px;align-items:center}
-.nav-links a{padding:9px 14px;border-radius:10px;color:var(--muted);font-size:.92rem;font-weight:500;transition:.22s}
+.nav-links a{padding:9px 14px;border-radius:8px;color:var(--muted);font-size:1rem;font-weight:600}
 .nav-links a:hover{color:var(--ink);background:var(--soft)}
-.nav-cta{background:var(--grad);color:#fff !important;font-weight:600 !important;box-shadow:var(--shadow)}
-nav.scrolled{background:rgba(255,255,255,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--panel-brd)}
-.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none}
-.burger span{width:24px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.nav-links a.nav-cta{background:var(--grad);color:#fff}
+nav.scrolled{background:rgba(255,255,255,.96);border-bottom-color:var(--panel-brd)}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:12px 10px;background:none;border:none}
+.burger span{width:24px;height:2px;background:var(--ink);border-radius:2px}
 
 /* hero */
-header{position:relative;padding:150px 0 90px}
-.hero{display:grid;grid-template-columns:1.35fr .9fr;gap:50px;align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:var(--a1);font-weight:700;margin-bottom:20px;padding:7px 14px;border:1px solid var(--panel-brd);border-radius:100px;background:#fff;box-shadow:var(--shadow)}
-.pulse{width:8px;height:8px;border-radius:50%;background:#22b6d6;box-shadow:0 0 0 0 rgba(34,182,214,.5);animation:pulse 2.2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,182,214,.45)}70%{box-shadow:0 0 0 11px rgba(34,182,214,0)}100%{box-shadow:0 0 0 0 rgba(34,182,214,0)}}
-.hero h1{font-size:clamp(2.5rem,6vw,4.3rem);line-height:1.03;font-weight:800;margin:0 0 18px}
-.hero .role{font-size:clamp(1.05rem,2vw,1.4rem);color:var(--muted);font-weight:500;margin-bottom:22px}
+header{position:relative;padding:150px 0 70px}
+.hero{display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5.6vw,3.7rem);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0 0 20px}
+.hero .role{font-size:clamp(1.1rem,2vw,1.35rem);line-height:1.45;color:var(--muted);margin-bottom:20px}
 .hero .role b{color:var(--ink);font-weight:600}
-.hero p.lead{color:var(--body);font-size:1.08rem;max-width:37ch;margin:0 0 30px}
-.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:12px;font-weight:600;font-size:.95rem;transition:.25s;border:1px solid transparent}
-.btn.primary{background:var(--grad);color:#fff;box-shadow:0 12px 26px -12px rgba(91,91,240,.5)}
-.btn.primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(91,91,240,.55)}
-.btn.ghost{border-color:var(--panel-brd);color:var(--ink);background:#fff;box-shadow:var(--shadow)}
-.btn.ghost:hover{border-color:var(--a1);color:var(--a1);transform:translateY(-2px)}
-.socials{display:flex;gap:12px}
-.socials a{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--panel-brd);border-radius:12px;color:var(--muted);background:#fff;transition:.25s;box-shadow:var(--shadow)}
-.socials a:hover{color:var(--a1);border-color:var(--a1);transform:translateY(-2px)}
+.hero p.lead{font-size:1.15rem;max-width:44ch;margin:0 0 30px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;padding:12px 20px;border-radius:8px;font-weight:600;font-size:1.02rem;border:1px solid transparent;transition:border-color .2s,color .2s,filter .2s}
+.btn.primary{background:var(--grad);color:#fff}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#c9cede;color:var(--ink);background:#fff}
+.btn.ghost:hover{border-color:var(--a1);color:var(--a1)}
+.socials{display:flex;gap:12px;justify-content:center}
+.socials a{width:46px;height:46px;display:grid;place-items:center;border:1px solid #c9cede;border-radius:8px;color:var(--muted);background:#fff;transition:border-color .2s,color .2s}
+.socials a:hover{color:var(--a1);border-color:var(--a1)}
 .socials svg{width:20px;height:20px}
 
 /* portrait */
-.portrait{position:relative;justify-self:center}
-.portrait .ring{position:absolute;inset:-10px;border-radius:26px;background:var(--grad);opacity:.14;filter:blur(3px)}
-.portrait img{position:relative;width:min(340px,72vw);height:auto;aspect-ratio:1/1.08;object-fit:cover;border-radius:22px;border:1px solid var(--panel-brd);box-shadow:var(--shadow-lg)}
+.portrait{justify-self:center}
+.portrait img{display:block;width:min(350px,72vw);height:auto;aspect-ratio:900/972;object-fit:cover;border-radius:10px;box-shadow:var(--shadow)}
 
 /* sections */
-section{padding:82px 0;position:relative}
-.sec-head{margin-bottom:42px;max-width:640px}
-.sec-tag{font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--a1);font-weight:700}
-.sec-head h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:800;margin:.35em 0 .2em}
+section{padding:66px 0;position:relative}
+.sec-head{margin-bottom:30px;max-width:680px}
+.sec-head h2,.contact-card h2{font-size:clamp(1.85rem,3.6vw,2.5rem);line-height:1.15;font-weight:800;margin:0 0 10px}
 .sec-head p{color:var(--muted);margin:0}
+#about p{max-width:62ch}
 
-/* pipeline */
-.pipeline{background:var(--panel);border:1px solid var(--panel-brd);border-radius:20px;padding:26px 28px;box-shadow:var(--shadow)}
+/* sense, estimate, decide, validate */
+.pipeline{background:var(--panel);border:1px solid var(--panel-brd);border-radius:12px;padding:26px 28px;box-shadow:var(--shadow)}
 .step{display:flex;gap:16px;align-items:stretch}
 .step .icol{width:42px;flex:none;display:flex;flex-direction:column;align-items:center}
-.step .s-ico{width:42px;height:42px;border-radius:12px;background:rgba(91,91,240,.10);border:1px solid rgba(91,91,240,.20);display:grid;place-items:center;color:var(--a1);flex:none}
-.step .s-ico svg{width:21px;height:21px}
-.step b{display:block;font-family:'Sora';font-size:.98rem;color:var(--ink)}
-.step span{color:var(--muted);font-size:.88rem;line-height:1.5}
-.pipe-arrow{flex:1;min-height:52px;display:flex;align-items:center;justify-content:center;color:#c3c8dc}
+.step .s-ico{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--a1);display:grid;place-items:center;color:var(--a1);flex:none}
+.step .s-ico svg{width:20px;height:20px}
+.step b{display:block;font-family:var(--display);font-weight:700;font-size:1.06rem;color:var(--ink)}
+.step span{color:var(--muted);font-size:1rem;line-height:1.45}
+.pipe-arrow{flex:1;min-height:46px;display:flex;align-items:center;justify-content:center;color:#a9b0c8}
 .pipe-arrow svg{width:14px;height:14px}
 
 /* cards */
 .grid{display:grid;gap:20px}
 .g2{grid-template-columns:repeat(2,1fr)}
-.card{background:var(--panel);border:1px solid var(--panel-brd);border-radius:20px;padding:28px;transition:.25s;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:stretch}
-.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#d6dbec}
-.card .ico{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;background:rgba(91,91,240,.10);border:1px solid rgba(91,91,240,.20);margin-bottom:18px}
-.card .ico svg{width:26px;height:26px;color:var(--a1)}
-.card h3{font-size:1.22rem;font-weight:700;margin:0 0 10px;color:var(--ink)}
-.card p{color:var(--body);margin:0 0 14px;font-size:.96rem}
-.card p b{color:var(--ink)}
-.chip{display:inline-block;font-size:.76rem;color:var(--a1);background:rgba(91,91,240,.08);border:1px solid rgba(91,91,240,.18);border-radius:100px;padding:4px 11px;margin:4px 6px 0 0;font-weight:600}
-.card .review-note{color:#c2410c;font-size:.82rem;font-style:italic;margin:-4px 0 12px}
 .g3{grid-template-columns:repeat(3,1fr)}
-.grid-label{font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--a1);font-weight:700;margin:38px 0 16px}
-.card .fig{margin-top:16px;flex:1;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--panel-brd);border-radius:12px;background:#fff;padding:10px;overflow:hidden}
+.group{font-size:1.22rem;font-weight:700;margin:44px 0 16px;padding-top:16px;border-top:2px solid var(--ink)}
+.card{background:var(--panel);border:1px solid var(--panel-brd);border-radius:12px;padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:stretch}
+.card .ico{margin-bottom:12px;line-height:0}
+.card .ico svg{width:28px;height:28px;color:var(--a1)}
+.card h4{font-size:1.24rem;line-height:1.25;font-weight:700;margin:0 0 10px}
+.card p{margin:0 0 14px}
+.card p b{color:var(--ink);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.9rem;line-height:1.3;color:var(--muted);background:var(--soft);border-radius:4px;padding:4px 9px}
+.card .review-note{color:#a8380a;font-size:.98rem;font-style:italic;margin:-4px 0 12px}
+.card .fig{margin-top:16px;flex:1;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--panel-brd);border-radius:6px;background:#fff;padding:10px;overflow:hidden}
 .card .fig a{display:block;cursor:zoom-in}
 .card .fig img{display:block;width:100%;height:auto}
 .card .fig.cover{padding:0}
 
 /* publications */
-.pub{display:flex;gap:20px;padding:22px 0;border-bottom:1px solid var(--panel-brd);transition:.25s}
-.pub:hover{padding-left:8px}
-.pub .yr{font-family:'Sora';font-weight:700;color:var(--a1);min-width:54px;font-size:1.05rem}
-.pub .yr .mo{display:block;font-size:.68rem;color:var(--faint);font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin-top:2px}
+.pub{display:flex;gap:20px;padding:20px 0;border-bottom:1px solid var(--panel-brd)}
+.pub .yr{font-family:var(--display);font-weight:700;color:var(--ink);min-width:54px;font-size:1.08rem}
+.pub .yr .mo{display:block;font-family:'Source Sans 3',sans-serif;font-size:.92rem;color:var(--faint);font-weight:400}
 .pub .body{flex:1}
-.pub .ttl{font-weight:600;color:var(--ink);margin-bottom:4px;font-size:1.02rem;line-height:1.35}
-.pub .ttl a{transition:.2s}
-.pub .ttl a:hover{color:var(--a1)}
+.pub .ttl{font-weight:600;color:var(--ink);margin-bottom:4px;font-size:1.1rem;line-height:1.35}
+.pub .ttl a{text-decoration:underline;text-decoration-color:#b9bfd6;text-underline-offset:3px}
+.pub .ttl a:hover{color:var(--a1);text-decoration-color:currentColor}
 .corr{color:var(--a1);font-size:.85em;margin-left:2px;cursor:help}
-.pub-legend{font-size:.8rem;color:var(--faint);margin-top:10px;text-align:right}
-.pub .auth{color:var(--muted);font-size:.9rem}
-.pub .auth b{color:var(--ink)}
-.pub .venue{display:inline-block;margin-top:7px;font-size:.8rem;color:var(--faint);font-style:italic}
-.pub .venue.review{color:#c2410c}
+.pub-legend{font-size:.95rem;color:var(--faint);margin-top:10px;text-align:right}
+.pub .auth{color:var(--muted);font-size:1rem}
+.pub .auth b{color:var(--ink);font-weight:600}
+.pub .venue{display:inline-block;margin-top:4px;font-size:1rem;color:var(--faint);font-style:italic}
+.pub .venue.review{color:#a8380a}
 
 /* skills */
-.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.skillcat{background:var(--panel);border:1px solid var(--panel-brd);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
-.skillcat h4{margin:0 0 14px;font-family:'Sora';font-size:1rem;color:var(--ink)}
-.pill{display:inline-block;font-size:.85rem;padding:7px 13px;margin:0 7px 9px 0;border-radius:10px;background:var(--soft);border:1px solid var(--panel-brd);color:var(--body);transition:.2s}
-.pill:hover{color:var(--a1);border-color:var(--a1)}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.skillcat{background:var(--panel);border:1px solid var(--panel-brd);border-radius:12px;padding:24px;box-shadow:var(--shadow)}
+.skillcat h3{margin:0 0 14px;font-weight:700;font-size:1.12rem}
+.pill{display:inline-block;font-size:.98rem;padding:5px 11px;margin:0 7px 8px 0;border-radius:4px;background:var(--soft);color:var(--body)}
 
 /* timeline */
 .tl{position:relative;padding-left:34px}
-.tl::before{content:"";position:absolute;left:13px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--a1),var(--a2))}
-.tl-item{position:relative;padding:0 0 34px}
-.tl-item::before{content:"";position:absolute;left:-30px;top:1px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--a1);box-shadow:0 0 0 4px rgba(91,91,240,.10)}
+.tl::before{content:"";position:absolute;left:13px;top:6px;bottom:6px;width:2px;background:#c3c8dc}
+.tl-item{position:relative;padding:0 0 32px}
+.tl-item::before{content:"";position:absolute;left:-27px;top:5px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--a1)}
 .tl-item:last-child{padding-bottom:0}
-.tl-item .when{font-size:.82rem;color:var(--a1);font-weight:700;letter-spacing:.03em}
-.tl-item h4{margin:5px 0 3px;font-size:1.15rem;font-family:'Sora';color:var(--ink)}
-.tl-item .where{color:var(--muted);font-size:.95rem}
-.tl-item .meta{color:var(--faint);font-size:.86rem;margin-top:4px}
+.tl-item .when{font-size:1rem;color:var(--a1);font-weight:600}
+.tl-item h3{margin:3px 0 2px;font-size:1.2rem;font-weight:700}
+.tl-item .where{color:var(--muted)}
+.tl-item .meta{color:var(--faint);font-size:1rem;margin-top:2px}
 
 /* contact */
-.contact-card{background:linear-gradient(160deg,#fff,#eef1fb);border:1px solid var(--panel-brd);border-radius:26px;padding:52px 40px;text-align:center;box-shadow:var(--shadow-lg)}
-.contact-card h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin:0 0 12px}
-.contact-card p{color:var(--muted);max-width:44ch;margin:0 auto 28px}
-.skip-link{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 16px;border-radius:0 0 10px 0;z-index:100;font-weight:600}
+.contact-card{background:var(--panel);border:1px solid var(--panel-brd);border-radius:12px;padding:46px 40px;text-align:center;box-shadow:var(--shadow)}
+.contact-card p{color:var(--muted);max-width:48ch;margin:0 auto 26px}
+.skip-link{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 16px;border-radius:0 0 8px 0;z-index:100;font-weight:600}
 .skip-link:focus{left:0}
 
-footer{padding:38px 0 60px;border-top:1px solid var(--panel-brd);color:var(--faint);font-size:.88rem}
+footer{padding:30px 0 50px;border-top:1px solid var(--panel-brd);color:var(--faint);font-size:.98rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
-/* reveal + a11y */
-.reveal{transition:opacity .6s cubic-bezier(.16,1,.3,1),transform .6s cubic-bezier(.16,1,.3,1)}
-.js .reveal{opacity:0;transform:translateY(26px)}
-.reveal.in{opacity:1;transform:none}
-:where(a,button,.btn,.socials a,.nav-links a):focus-visible{outline:2px solid var(--a1);outline-offset:3px;border-radius:10px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .reveal{opacity:1!important;transform:none!important}}
+/* keyboard focus and reduced motion */
+:where(a,button,.btn,.socials a,.nav-links a):focus-visible{outline:2px solid var(--a1);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 @media(max-width:860px){
-  .hero{grid-template-columns:1fr;text-align:center;gap:38px}
+  header{padding:104px 0 46px}
+  .hero{grid-template-columns:1fr;text-align:center;gap:30px}
+  .portrait{order:-1}
   .portrait img{width:min(250px,60vw)}
   .hero p.lead{margin-left:auto;margin-right:auto}
-  .cta-row,.socials{justify-content:center}
-  .portrait{order:-1}
-  .g2,.skills{grid-template-columns:1fr}
-  .g3{grid-template-columns:1fr}
-  .nav-links{position:fixed;inset:70px 0 auto 0;flex-direction:column;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);padding:18px;gap:4px;border-bottom:1px solid var(--panel-brd);transform:translateY(-140%);transition:.4s;box-shadow:var(--shadow)}
-  .nav-links.open{transform:none}
-  .nav-links a{padding:14px}
-  .burger{display:flex}
+  .cta-row{justify-content:center}
+  .g2,.g3,.skills{grid-template-columns:1fr}
+  section{padding:50px 0}
+  .contact-card{padding:38px 22px}
+  .js .nav-links{position:fixed;inset:70px 0 auto 0;flex-direction:column;background:#fff;padding:18px;gap:4px;border-bottom:1px solid var(--panel-brd);visibility:hidden;transform:translateY(-140%);transition:transform .3s,visibility .3s;box-shadow:var(--shadow)}
+  .js .nav-links.open{transform:none;visibility:visible}
+  .nav-links{flex-wrap:wrap}
+  .js .nav-links a{padding:14px}
+  .js .burger{display:flex}
+  html:not(.js) nav{position:static}
+  html:not(.js) nav .wrap{height:auto;flex-direction:column;padding:12px 24px}
 }
 </style>
 <script>document.documentElement.className='js'</script>
@@ -196,27 +190,28 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   "alternateName": "Thomas Gu",
   "url": "https://thomasgu1997.github.io/",
   "image": "https://thomasgu1997.github.io/assets/profile.jpg",
-  "jobTitle": "Ph.D., Civil Engineering",
-  "affiliation": { "@type": "CollegeOrUniversity", "name": "McMaster University" },
+  "honorificSuffix": "Ph.D.",
+  "jobTitle": "Engineering researcher",
   "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "McMaster University" },
     { "@type": "CollegeOrUniversity", "name": "Hohai University" },
     { "@type": "CollegeOrUniversity", "name": "Guilin University of Electronic Technology" }
   ],
   "knowsAbout": ["Machine learning", "Optimization", "Sequential decision-making", "Simulation", "Data science", "Intelligent transportation systems"],
   "sameAs": [
     "https://scholar.google.com/citations?user=7MYbphwAAAAJ",
-    "https://www.linkedin.com/in/thomas-gu-046637229/",
+    "https://www.linkedin.com/in/thomas-yuhang-gu/",
     "https://github.com/ThomasGu1997"
   ]
 }
 </script>
 </head>
 <body>
-<a class="skip-link" href="#about">Skip to content</a>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <nav id="nav">
   <div class="wrap">
-    <a href="#top" class="brand">A state of quiet perfection—<br>nothing superfluous,<br>nothing missing<span class="dot">.</span></a>
+    <a href="#top" class="brand">A state of quiet perfection,<br>nothing superfluous,<br>nothing missing<span class="dot">.</span></a>
     <div class="nav-links" id="navlinks">
       <a href="#about">About</a>
       <a href="#research">Research</a>
@@ -229,22 +224,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   </div>
 </nav>
 
-<main>
+<main id="main">
 <header id="top">
   <div class="wrap">
     <div class="hero">
-      <div class="reveal in">
-        <span class="eyebrow"><span class="pulse"></span> McMaster University · Hamilton, Canada</span>
+      <div>
         <h1>Yuhang <span style="color:var(--muted);font-weight:600">(Thomas)</span> Gu</h1>
-        <div class="role"><b>Ph.D., Civil Engineering</b> — Machine Learning, Optimization &amp; Sequential Decision-Making for Complex Real-World Systems</div>
-        <p class="lead">I build and rigorously validate estimation models and optimization algorithms that turn noisy, real-world data into reliable decisions.</p>
+        <div class="role"><b>Ph.D., Civil Engineering, McMaster University</b><br>Machine Learning, Optimization &amp; Sequential Decision-Making for Complex Real-World Systems</div>
+        <p class="lead">I build models that estimate the state of a system from sensor data, and optimization algorithms that use those estimates to decide what to do next. I test both against established baselines.</p>
         <div class="cta-row">
-          <a href="#research" class="btn primary">Explore my research</a>
-          <a href="#contact" class="btn ghost">Get in touch</a>
+          <a href="#research" class="btn primary">See my research</a>
+          <a href="#publications" class="btn ghost">See my publications</a>
         </div>
       </div>
-      <div class="portrait reveal in">
-        <span class="ring"></span>
+      <div class="portrait">
         <img src="assets/profile.jpg" alt="Portrait of Yuhang (Thomas) Gu" width="900" height="972" fetchpriority="high" />
       </div>
     </div>
@@ -254,18 +247,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 <section id="about">
   <div class="wrap">
     <div class="grid g2" style="align-items:center;gap:44px">
-      <div class="reveal">
-        <div class="sec-tag">About</div>
-        <div class="sec-head" style="margin-bottom:18px"><h2>Turning messy data into <span class="grad-text">defensible decisions.</span></h2></div>
-        <p style="color:var(--body)">I'm an engineering researcher from <b style="color:var(--ink)">McMaster University</b>, working at the intersection of machine learning, optimization, and simulation. My research turns noisy sensor data into reliable estimates, and estimates into operational decisions — validating every step: benchmarking against strong baselines, cross-validating, and confirming results hold up before they're trusted. Intelligent transportation is my proving ground; the methods generalize.</p>
-        <p style="color:var(--body)">I'm the author of <b style="color:var(--ink)">peer-reviewed journal publications</b> and a peer reviewer for <i>Transportation Research Part A</i>, <i>Transportmetrica A</i>, <i>Transportmetrica B</i>, <i>IEEE Access</i>, <i>Cluster Computing</i>, <i>Scientific Reports</i>, and <i>Measurement and Control</i>.</p>
+      <div>
+        <div class="sec-head" style="margin-bottom:18px"><h2>About me</h2></div>
+        <p style="color:var(--body)">I'm an engineering researcher from <b style="color:var(--ink)">McMaster University</b>, working at the intersection of machine learning, optimization, and simulation. My methods estimate how many vehicles are waiting at a traffic signal and use those estimates to choose the next signal plan. I use cross-validation to tune the classifiers. For signal control, I compare methods under the same simulated traffic and test the differences statistically. My Ph.D. research focused on traffic signals and road networks. I am also interested in other systems that make repeated decisions from live data.</p>
+        <p style="color:var(--body)">I have published in <i>Transportation Research Record</i>, <i>IEEE Access</i>, and the <i>Journal of Advanced Transportation</i>. I am a peer reviewer for <i>Transportation Research Part A</i>, <i>Transportmetrica A</i>, <i>Transportmetrica B</i>, <i>IEEE Access</i>, <i>Cluster Computing</i>, <i>Scientific Reports</i>, and <i>Measurement and Control</i>.</p>
       </div>
-      <div class="reveal">
+      <div>
         <div class="pipeline">
-          <div class="step"><div class="icol"><div class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8a6 6 0 010 8.4M7.8 16.2a6 6 0 010-8.4M19 5a10 10 0 010 14M5 19A10 10 0 015 5"/></svg></div><div class="pipe-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 4v14M6 13l6 6 6-6"/></svg></div></div><div><b>Sense</b><span>Noisy, real-world sensor and detector data</span></div></div>
-          <div class="step"><div class="icol"><div class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h4l2 6 4-14 2 8h6"/></svg></div><div class="pipe-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 4v14M6 13l6 6 6-6"/></svg></div></div><div><b>Estimate</b><span>Deep-learning + neuro-fuzzy models turn signals into reliable estimates</span></div></div>
-          <div class="step"><div class="icol"><div class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div><div class="pipe-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 4v14M6 13l6 6 6-6"/></svg></div></div><div><b>Decide</b><span>Constrained optimization turns estimates into operational decisions</span></div></div>
-          <div class="step"><div class="icol"><div class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg></div></div><div><b>Validate</b><span>Strong baselines, k-fold cross-validation, significance tests — before results are trusted</span></div></div>
+          <div class="step"><div class="icol"><div class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8a6 6 0 010 8.4M7.8 16.2a6 6 0 010-8.4M19 5a10 10 0 010 14M5 19A10 10 0 015 5"/></svg></div><div class="pipe-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 4v14M6 13l6 6 6-6"/></svg></div></div><div><b>Sense</b><span>Stopline detectors and other traffic sensors</span></div></div>
+          <div class="step"><div class="icol"><div class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h4l2 6 4-14 2 8h6"/></svg></div><div class="pipe-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 4v14M6 13l6 6 6-6"/></svg></div></div><div><b>Estimate</b><span>Deep-learning and neuro-fuzzy models estimate queues from detector data</span></div></div>
+          <div class="step"><div class="icol"><div class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div><div class="pipe-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 4v14M6 13l6 6 6-6"/></svg></div></div><div><b>Decide</b><span>Constrained optimization selects the next signal plan</span></div></div>
+          <div class="step"><div class="icol"><div class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg></div></div><div><b>Validate</b><span>Comparisons with established baselines, k-fold cross-validation, and significance tests</span></div></div>
         </div>
       </div>
     </div>
@@ -274,106 +266,105 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
 <section id="research">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-tag">Research</div>
-      <h2>What I work on</h2>
-      <p>Machine learning and operations research applied to real, noisy, high-stakes systems — with the flagship results below.</p>
+    <div class="sec-head">
+      <h2>Research</h2>
+      <p>Machine learning and operations research for traffic signal control, road safety, and logistics.</p>
     </div>
-    <div class="grid-label reveal">Research in Progress · Ph.D., McMaster University</div>
+    <h3 class="group">Research in progress (Ph.D. research, McMaster University)</h3>
     <div class="grid g2">
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2.5"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.8 7.2l3.3 3.2M6.8 16.8l3.3-3.2M17.2 7.2l-3.3 3.2M17.2 16.8l-3.3-3.2"/></svg></div>
-        <h3>Network-Scale Signal Control under Oversaturation</h3>
-        <p>Extending queue-aware signal optimization from a single corridor to a congested urban network. A fixed plan tuned to be optimal on one corridor can degrade the whole network when it is deployed everywhere. This work names that gap <b>the price of local optimality</b>. The remedy recasts the queue-aware objective as an adaptive control law that re-decides every few seconds, with an optional perimeter gate that solves a capacity-constrained admission linear program to meter inflow at the network boundary. Evaluated at network scale in microsimulation against strong adaptive baselines.</p>
+        <h4>Network-Scale Signal Control under Oversaturation</h4>
+        <p>This work extends queue-aware signal optimization from a single corridor to a congested urban network. A fixed plan tuned to be optimal on one corridor can make traffic worse across the whole network when it is deployed everywhere. I call that gap <b>the price of local optimality</b>. To reduce it, the queue-aware objective becomes an adaptive control law that updates the signals every few seconds. An optional perimeter gate limits the inflow at the network boundary by solving a capacity-constrained linear program. I evaluate the method in network-scale microsimulation against adaptive baselines.</p>
         <p class="review-note">First-author manuscript in preparation</p>
         <div class="chips"><span class="chip">Adaptive signal control</span><span class="chip">Perimeter gating</span><span class="chip">Network optimization</span></div>
         <div class="fig"><a href="assets/research/network-perimeter-gating.png" target="_blank" rel="noopener" aria-label="View full-size study-network figure"><img src="assets/research/network-perimeter-gating.png" alt="The 21-intersection study network with metered gating entries around its perimeter" width="1400" height="1467" loading="lazy" /></a></div>
       </div>
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 12l6.4-6.4"/><circle cx="8.5" cy="15" r="1.5"/></svg></div>
-        <h3>Network-Scale Conflict-Risk Prediction</h3>
-        <p>Predicting where rear-end conflict risk will concentrate across a signalized network, one cycle ahead, from the sparse stopline detectors intersections already have. Congestion blinds those detectors exactly where risk builds. A <b>spatiotemporal graph neural network</b> therefore treats every road cell, observed or not, as a node in a typed directed graph and infers risk in the blind spots. The risk fields are built and validated entirely in SUMO microsimulation, against simulated collisions never used in training. The work extends my queue-estimation and queuing-status studies from traffic state to safety.</p>
+        <h4>Network-Scale Conflict-Risk Prediction</h4>
+        <p>This work predicts, one signal cycle ahead, where rear-end conflict risk will concentrate across a signalized network. It uses the sparse stopline detectors that intersections already have. In congestion, queues grow beyond the range of those detectors, so the places where risk builds up are not observed. The road network therefore becomes a graph. Each road cell, observed or not, is a node, and each link has a direction and a type. A <b>spatiotemporal graph neural network</b> uses this graph to infer the risk in the cells that the detectors cannot see. The risk fields are built and validated entirely in SUMO microsimulation, against simulated collisions that are never used in training. The study extends my earlier work on queue estimation and queuing status to road safety.</p>
         <p class="review-note">First-author manuscript in preparation</p>
         <div class="chips"><span class="chip">Graph neural networks</span><span class="chip">Surrogate safety</span><span class="chip">Proactive risk screening</span></div>
         <div class="fig"><a href="assets/research/conflict-risk-network.svg" target="_blank" rel="noopener" aria-label="View full-size conflict-risk schematic"><img src="assets/research/conflict-risk-network.svg" alt="Schematic of a conflict-risk field over a signalized network: a queue backs up past a stopline detector's sensing range, and risk concentrates on cells the detector cannot see" width="1400" height="1467" loading="lazy" /></a></div>
       </div>
     </div>
-    <div class="grid-label reveal">Flagship Results · Ph.D., McMaster University</div>
+    <h3 class="group">Flagship results (Ph.D. research, McMaster University)</h3>
     <div class="grid g2">
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div>
-        <h3>Optimization &amp; Sequential Decision-Making</h3>
-        <p>Optimizing operational decisions under hard constraints. My flagship Queue-Aware Signal Timing Optimization (QASTO) method re-optimizes an operational control plan cycle after cycle from live queue information — reducing average delay by <b>72%</b> versus a throughput-optimal baseline while matching its throughput within <b>3.1%</b>, and pruning <b>62%</b> of the candidate solution space.</p>
-        <p class="review-note">First-author manuscript under review · Transportation Research Part B: Methodological</p>
-        <div class="chips"><span class="chip">Constrained optimization</span><span class="chip">Search-space pruning</span><span class="chip">Metaheuristics</span></div>
-        <div class="fig"><a href="assets/research/qasto-framework.png" target="_blank" rel="noopener" aria-label="View full-size QASTO framework figure"><img src="assets/research/qasto-framework.png" alt="The QASTO framework: queue-aware feasible-space reduction for corridor signal-timing optimization" width="1400" height="1513" loading="lazy" /></a></div>
+        <h4>Optimization &amp; Sequential Decision-Making</h4>
+        <p>I developed Queue-Aware Signal Timing Optimization (QASTO). It uses traffic counts and queue estimates from the previous cycle to select the signal plan for the next one. I tested it in SUMO microsimulation on a three-intersection corridor. At the highest symmetric demand tested, average delay was <b>72%</b> lower than under max-pressure control, with throughput within <b>3.1%</b>. At that demand, the queue-based rules ruled out on average <b>62%</b> of the initial signal plans at each intersection.</p>
+        <p class="review-note">First-author manuscript under review</p>
+        <div class="chips"><span class="chip">Constrained optimization</span><span class="chip">Search-space pruning</span><span class="chip">Structured search</span></div>
+        <div class="fig"><a href="assets/research/qasto-framework.png" target="_blank" rel="noopener" aria-label="View full-size QASTO framework figure"><img src="assets/research/qasto-framework.png" alt="The QASTO framework: queue estimates narrow the search for corridor signal plans" width="1400" height="1513" loading="lazy" /></a></div>
       </div>
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10l2 2M5 19l2-2m10-10l2-2"/></svg></div>
-        <h3>Machine Learning &amp; Estimation</h3>
-        <p>Building and benchmarking estimation models on real-world data. A deep-learning + neuro-fuzzy (ANFIS) framework in <b>TensorFlow/Keras</b> estimated cycle-by-cycle queue lengths to <b>1.65–9.25% MAPE</b>, with a compact MLP outperforming a heavier CNN-LSTM-attention benchmark (<i>IEEE Access</i>, 2024).</p>
+        <h4>Machine Learning &amp; Estimation</h4>
+        <p>This framework estimates the longest queue in each signal cycle from stopline detector data. It combines deep learning in <b>TensorFlow</b> with an adaptive neuro-fuzzy inference system (ANFIS). In VISSIM microsimulation calibrated with field data, the mean absolute percentage error was <b>1.65%</b> off peak in Huai'an and <b>9.25%</b> in the oversaturated evening peak in Panjin. The first stage decides whether each vehicle is queuing. In the Panjin test, a multilayer perceptron did this with 0.84 accuracy, compared with 0.79 for a CNN-LSTM-attention model (<i>IEEE Access</i>, 2024).</p>
         <div class="chips"><span class="chip">Deep learning</span><span class="chip">Estimation</span><span class="chip">ANFIS</span></div>
         <div class="fig"><a href="assets/research/queue-framework.png" target="_blank" rel="noopener" aria-label="View full-size framework figure"><img src="assets/research/queue-framework.png" alt="Framework of the integrated deep-learning and ANFIS cycle queue-length estimation method" width="1400" height="1602" loading="lazy" /></a></div>
       </div>
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h4l2 6 4-14 2 8h6"/></svg></div>
-        <h3>Anomaly Detection &amp; Screening</h3>
-        <p>Detecting rare, irregular patterns in noisy operational data — headway anomaly detection for lane-based queuing-status classification, where a random forest won a four-algorithm benchmark at 0.83 accuracy / 0.918 AUC (<i>Transportation Research Record</i>, 2025). The same discipline transfers directly to fraud- and risk-screening problems.</p>
+        <h4>Anomaly Detection &amp; Screening</h4>
+        <p>Unusual gaps between vehicles at the stopline help to show which vehicles are queuing. I evaluated three classifiers and a clustering method on this task. The random forest performed best among the classifiers (<i>Transportation Research Record</i>, 2025). In my thesis analysis, which used held-out data from a field-calibrated VISSIM microsimulation, the random forest reached 0.83 accuracy and an AUC of 0.918.</p>
         <div class="chips"><span class="chip">Anomaly detection</span><span class="chip">Statistical validation</span></div>
         <div class="fig"><a href="assets/research/anomaly-headway.svg" target="_blank" rel="noopener" aria-label="View full-size headway-anomaly schematic"><img src="assets/research/anomaly-headway.svg" alt="Schematic of headway anomaly detection: freely flowing cars keep even spacing while a queue packs up at a red signal, leaving one unusually large gap; the stopline detector's event stream below shows the same crossings as ticks with that anomalous gap flagged" width="1400" height="1080" loading="lazy" /></a></div>
       </div>
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
-        <h3>Simulation &amp; Quantitative Analysis</h3>
-        <p>High-fidelity microsimulation (<b>SUMO, VISSIM</b>) calibrated to field data — a testbed for the decision algorithms I build — with end-to-end analysis pipelines automated in Python and rigorous validation: k-fold cross-validation, hypothesis testing, and head-to-head benchmarking to keep results reproducible.</p>
-        <div class="chips"><span class="chip">SUMO · VISSIM</span><span class="chip">Python pipelines</span><span class="chip">k-fold CV</span></div>
-        <div class="fig cover"><a href="assets/research/simulation.jpg" target="_blank" rel="noopener" aria-label="View full-size simulation screenshot"><img src="assets/research/simulation.jpg" alt="SUMO microscopic simulation of the signalized study intersection with four-phase signal timing" width="1400" height="1152" loading="lazy" /></a></div>
+        <h4>Simulation &amp; Quantitative Analysis</h4>
+        <p>I build traffic models in <b>SUMO and VISSIM</b> and calibrate them with field data where it is available. My Python scripts repeat each simulation many times, compare the methods, and test whether the differences are statistically significant.</p>
+        <div class="chips"><span class="chip">SUMO, VISSIM</span><span class="chip">Python pipelines</span><span class="chip">k-fold CV</span></div>
+        <div class="fig cover"><a href="assets/research/simulation.jpg" target="_blank" rel="noopener" aria-label="View full-size simulation screenshot"><img src="assets/research/simulation.jpg" alt="Microsimulation of a signalized intersection with the study lane highlighted" width="1400" height="1152" loading="lazy" /></a></div>
       </div>
     </div>
-    <div class="grid-label reveal">Earlier Work · M.Phil., Hohai University (2019–2022)</div>
+    <h3 class="group">Earlier work (M.Phil., Hohai University, 2019–2022)</h3>
     <div class="grid g3">
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 16V6h13v10H1zM14 9h4l4 4v3h-3"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
-        <h3>Emergency Medical Logistics</h3>
-        <p>Metro-integrated delivery of medical supplies under public-health emergencies — three-phase routing (truck short haul, metro long haul, medical-van delivery) optimized with metaheuristics (<i>Transportation Research Record</i>, 2024).</p>
+        <h4>Emergency Medical Logistics</h4>
+        <p>In a public-health emergency, medical supplies must reach medical centers quickly. In this design, trucks bring them to the metro, trains carry them across the city, and medical vans make the last trip. An improved adaptive genetic algorithm plans the routes (<i>Transportation Research Record</i>, 2024).</p>
         <div class="chips"><span class="chip">VRP / VRPTW</span><span class="chip">Metaheuristics</span></div>
         <div class="fig"><a href="assets/research/master-logistics.png" target="_blank" rel="noopener" aria-label="View full-size metro-based logistics figure"><img src="assets/research/master-logistics.png" alt="Concept of metro-integrated medical-supplies delivery: truck short haul, underground metro long haul, and medical-van routing" width="1400" height="652" loading="lazy" /></a></div>
       </div>
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 11h14M9 19l-2 3M15 19l2 3M9 15h.01M15 15h.01"/></svg></div>
-        <h3>Metro-Based Urban Logistics</h3>
-        <p>Delivery route planning on a single passenger metro line — road short haul, metro long haul, and last-mile ground delivery — with routes optimized by metaheuristics (ACO, PSO) (<i>IEEE Access</i>, 2021).</p>
-        <div class="chips"><span class="chip">Route planning</span><span class="chip">ACO · PSO</span></div>
+        <h4>Metro-Based Urban Logistics</h4>
+        <p>Parcels can share a passenger metro line. Short road trips bring them to the line and from the line to the customer. In a Nanjing case study, a savings heuristic with improved tabu search found better routes in less computing time than ant colony or particle swarm optimization (<i>IEEE Access</i>, 2021).</p>
+        <div class="chips"><span class="chip">Route planning</span><span class="chip">Tabu search</span></div>
         <div class="fig"><a href="assets/research/master-metroline.png" target="_blank" rel="noopener" aria-label="View full-size metro-line delivery figure"><img src="assets/research/master-metroline.png" alt="Urban logistics delivery process based on a single metro line: road short haul, metro long haul, and last-mile ground delivery" width="1400" height="908" loading="lazy" /></a></div>
       </div>
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg></div>
-        <h3>Urban Network Evaluation</h3>
-        <p>Comprehensive evaluation of urban integrated transportation networks with multivariate statistical analysis — index screening, AHP + entropy weighting, and grey relational analysis (<i>IEEE Access</i>, 2021).</p>
-        <div class="chips"><span class="chip">Multivariate analysis</span><span class="chip">AHP · entropy weighting</span></div>
+        <h4>Urban Network Evaluation</h4>
+        <p>This case study scores the transportation network of Haimen as a whole. It screens the indicators, weights them with the analytic hierarchy process (AHP) and entropy, and combines them with grey relational analysis (<i>IEEE Access</i>, 2021).</p>
+        <div class="chips"><span class="chip">Multivariate analysis</span><span class="chip">AHP, entropy weighting</span></div>
         <div class="fig"><a href="assets/research/master-evaluation.png" target="_blank" rel="noopener" aria-label="View full-size evaluation framework figure"><img src="assets/research/master-evaluation.png" alt="Framework of the comprehensive evaluation of urban integrated transportation networks with multivariate statistical analysis" width="1400" height="822" loading="lazy" /></a></div>
       </div>
     </div>
-    <div class="grid-label reveal">Earlier Work · B.Eng., Guilin University of Electronic Technology (2015–2019)</div>
+    <h3 class="group">Earlier work (B.Eng., Guilin University of Electronic Technology, 2015–2019)</h3>
     <div class="grid g3">
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
-        <h3>Taxi Origin–Destination Analytics</h3>
-        <p>Large-scale taxi / floating-car origin–destination analysis across an urban road network — SQL querying on a MariaDB relational database, spatial travel-demand analysis in TransCAD, and demand-pattern and trend characterization (software copyright 2019SR0559116).</p>
-        <div class="chips"><span class="chip">SQL · MariaDB</span><span class="chip">TransCAD</span><span class="chip">Travel demand</span></div>
+        <h4>Taxi Origin–Destination Analytics</h4>
+        <p>I built a MariaDB system for taxi GPS records from Nanning and used SQL to find where trips start and end (software copyright 2019SR0559116). I then studied the travel demand in TransCAD.</p>
+        <div class="chips"><span class="chip">SQL, MariaDB</span><span class="chip">TransCAD</span><span class="chip">Travel demand</span></div>
         <div class="fig"><a href="assets/research/undergrad-od.svg" target="_blank" rel="noopener" aria-label="View full-size origin–destination schematic"><img src="assets/research/undergrad-od.svg" alt="Schematic of taxi origin–destination flows across an urban road network, fed by a relational database" width="1400" height="760" loading="lazy" /></a></div>
       </div>
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 010 6H9"/></svg></div>
-        <h3>Shared-Parking Charge Management</h3>
-        <p>A smart shared-parking platform, established end to end — owners rent out idle spaces, drivers find and book them via Android / WeChat / iOS clients, with license-plate recognition and smart parking locks handling access and charging (First Prize, Transport Science and Technology Competition, Changsha, 2018).</p>
+        <h4>Shared-Parking Charge Management</h4>
+        <p>On this shared-parking platform, owners rent out idle spaces, and drivers find and book them through Android, iOS, and WeChat clients. License-plate recognition and smart parking locks handle access and charging. The project won First Prize at the Transport Science and Technology Competition in Changsha in 2018.</p>
         <div class="chips"><span class="chip">Resource allocation</span><span class="chip">License-plate recognition</span><span class="chip">IoT systems</span></div>
         <div class="fig"><a href="assets/research/undergrad-parking.svg" target="_blank" rel="noopener" aria-label="View full-size shared-parking schematic"><img src="assets/research/undergrad-parking.svg" alt="Schematic of a shared parking lot with occupied and free bays, a pricing tag, and a short-term availability forecast" width="1400" height="760" loading="lazy" /></a></div>
       </div>
-      <div class="card reveal">
+      <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2a7 7 0 00-4-12z"/></svg></div>
-        <h3>Expressway Optoelectronic Delineator</h3>
-        <p>A patented optoelectronic delineator for expressways — roadside optical guidance posts that keep the road alignment visible at night and in poor visibility (utility patent CN208701530U).</p>
+        <h4>Expressway Optoelectronic Delineator</h4>
+        <p>These roadside posts for expressways combine reflectors and lights. They keep the road alignment visible at night and in poor visibility (Chinese utility model patent CN208701530U).</p>
         <div class="chips"><span class="chip">Road safety</span><span class="chip">Traffic guidance</span></div>
         <div class="fig"><a href="assets/research/undergrad-delineator.svg" target="_blank" rel="noopener" aria-label="View full-size delineator schematic"><img src="assets/research/undergrad-delineator.svg" alt="Schematic of an expressway curve at night lined with glowing delineator posts guiding a vehicle" width="1400" height="760" loading="lazy" /></a></div>
       </div>
@@ -383,65 +374,61 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
 <section id="publications">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-tag">Publications</div>
-      <h2>Selected work</h2>
-      <p>Peer-reviewed journal articles applying machine learning and optimization to real-world operational systems.</p>
+    <div class="sec-head">
+      <h2>Publications</h2>
+      <p>These journal articles cover traffic estimation, transportation networks, and logistics. One more manuscript is under review.</p>
     </div>
-    <div class="reveal">
-      <div class="pub"><div class="yr">2026<span class="mo">Jul</span></div><div class="body"><div class="ttl">Queue-Aware Feasible-Space Reduction for Signal Timing Optimization under Congested Traffic</div><div class="auth"><b>Gu, Y.</b><span class="corr" title="Corresponding author">&#9993;</span>; Razavi, S.; Habibi, S.</div><span class="venue review">Under review · Transportation Research Part B: Methodological</span></div></div>
-      <div class="pub"><div class="yr">2025<span class="mo">May</span></div><div class="body"><div class="ttl"><a href="https://doi.org/10.1177/03611981251332259" target="_blank" rel="noopener">Headway Anomaly Detection for Lane-Based Queuing Status Classification Using Detector Presence Data: A Comparative Study</a></div><div class="auth"><b>Gu, Y.</b><span class="corr" title="Corresponding author">&#9993;</span>; Razavi, S.; Yang, H.</div><span class="venue">Transportation Research Record</span></div></div>
+    <div>
+      <div class="pub"><div class="yr">2026</div><div class="body"><div class="ttl">Queue-Aware Search-Space Reduction for Adaptive Corridor Signal Timing Optimization</div><div class="auth"><b>Gu, Y.</b><span class="corr" title="Corresponding author">&#9993;</span>; Razavi, S.; Habibi, S.</div><span class="venue review">Under review</span></div></div>
+      <div class="pub"><div class="yr">2025<span class="mo">May</span></div><div class="body"><div class="ttl"><a href="https://doi.org/10.1177/03611981251332259" target="_blank" rel="noopener">Headway Anomaly Detection for Lane-Based Queuing Status Classification Using Detector Presence Data: Comparative Study</a></div><div class="auth"><b>Gu, Y.</b><span class="corr" title="Corresponding author">&#9993;</span>; Razavi, S.; Yang, H.</div><span class="venue">Transportation Research Record</span></div></div>
       <div class="pub"><div class="yr">2024<span class="mo">Nov</span></div><div class="body"><div class="ttl"><a href="https://doi.org/10.1109/ACCESS.2024.3493753" target="_blank" rel="noopener">Cycle Maximum Queue Length Estimation: An Integrated Deep Learning and Adaptive Neuro-Fuzzy Inference System Framework</a></div><div class="auth"><b>Gu, Y.</b><span class="corr" title="Corresponding author">&#9993;</span>; Razavi, S.; Habibi, S.</div><span class="venue">IEEE Access</span></div></div>
       <div class="pub"><div class="yr">2024<span class="mo">Feb</span></div><div class="body"><div class="ttl"><a href="https://doi.org/10.1177/03611981231223287" target="_blank" rel="noopener">Medical Supplies Delivery Route Optimization under Public Health Emergencies Incorporating Metro-based Logistics System</a></div><div class="auth">Sun, K.<span class="corr" title="Corresponding author">&#9993;</span>; <b>Gu, Y.</b>; Ma, K.W.F.; Zheng, C.; Wu, F.</div><span class="venue">Transportation Research Record</span></div></div>
-      <div class="pub"><div class="yr">2022<span class="mo">May</span></div><div class="body"><div class="ttl"><a href="https://doi.org/10.1155/2022/5458760" target="_blank" rel="noopener">Multimodal Transport Path Selection of Cold-Chain Logistics Based on Improved Particle Swarm Optimization</a></div><div class="auth">Zheng, C.; Sun, K.; <b>Gu, Y.</b>; Shen, J.<span class="corr" title="Corresponding author">&#9993;</span>; Du, M.</div><span class="venue">Journal of Advanced Transportation</span></div></div>
-      <div class="pub"><div class="yr">2021<span class="mo">Dec</span></div><div class="body"><div class="ttl"><a href="https://doi.org/10.1109/ACCESS.2021.3132169" target="_blank" rel="noopener">Comprehensive Evaluation of Urban Integrated Transportation Network with Multivariate Statistical Analysis</a></div><div class="auth">Zheng, C.<span class="corr" title="Corresponding author">&#9993;</span>; <b>Gu, Y.</b>; Shen, J.; Du, M.; Ma, G.; Sun, K.</div><span class="venue">IEEE Access</span></div></div>
+      <div class="pub"><div class="yr">2022<span class="mo">May</span></div><div class="body"><div class="ttl"><a href="https://doi.org/10.1155/2022/5458760" target="_blank" rel="noopener">Multimodal Transport Path Selection of Cold Chain Logistics Based on Improved Particle Swarm Optimization Algorithm</a></div><div class="auth">Zheng, C.; Sun, K.; <b>Gu, Y.</b>; Shen, J.<span class="corr" title="Corresponding author">&#9993;</span>; Du, M.</div><span class="venue">Journal of Advanced Transportation</span></div></div>
+      <div class="pub"><div class="yr">2021<span class="mo">Dec</span></div><div class="body"><div class="ttl"><a href="https://doi.org/10.1109/ACCESS.2021.3132169" target="_blank" rel="noopener">Comprehensive Evaluation of Urban Integrated Transportation Network With Multivariate Statistical Analysis: A Case Study of Haimen</a></div><div class="auth">Zheng, C.<span class="corr" title="Corresponding author">&#9993;</span>; <b>Gu, Y.</b>; Shen, J.; Du, M.; Ma, G.; Sun, K.</div><span class="venue">IEEE Access</span></div></div>
       <div class="pub"><div class="yr">2021<span class="mo">Mar</span></div><div class="body"><div class="ttl"><a href="https://doi.org/10.1109/ACCESS.2021.3069415" target="_blank" rel="noopener">Urban Logistics Delivery Route Planning Based on a Single Metro Line</a></div><div class="auth">Zheng, C.<span class="corr" title="Corresponding author">&#9993;</span>; <b>Gu, Y.</b>; Shen, J.; Du, M.</div><span class="venue">IEEE Access</span></div></div>
     <div class="pub-legend">&#9993; Corresponding author</div>
     </div>
-    <div style="text-align:center;margin-top:30px" class="reveal">
-      <a href="https://scholar.google.com/citations?user=7MYbphwAAAAJ&hl=en" target="_blank" rel="noopener" class="btn ghost">See all on Google Scholar →</a>
+    <div style="text-align:center;margin-top:30px">
+      <a href="https://scholar.google.com/citations?user=7MYbphwAAAAJ&hl=en" target="_blank" rel="noopener" class="btn ghost">See all on Google Scholar</a>
     </div>
   </div>
 </section>
 
 <section id="skills">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-tag">Toolkit</div>
-      <h2>Skills &amp; tools</h2>
+    <div class="sec-head">
+      <h2>Skills and tools</h2>
     </div>
     <div class="skills">
-      <div class="skillcat reveal"><h4>Languages &amp; Data</h4><span class="pill">Python</span><span class="pill">pandas</span><span class="pill">NumPy</span><span class="pill">scikit-learn</span><span class="pill">Matplotlib / Seaborn</span><span class="pill">MATLAB</span><span class="pill">SQL</span><span class="pill">Git</span></div>
-      <div class="skillcat reveal"><h4>Machine Learning</h4><span class="pill">TensorFlow / Keras</span><span class="pill">Deep learning (MLP)</span><span class="pill">Classification</span><span class="pill">Anomaly detection</span><span class="pill">Clustering (GMM)</span><span class="pill">ANFIS</span></div>
-      <div class="skillcat reveal"><h4>Optimization &amp; OR</h4><span class="pill">Combinatorial optimization</span><span class="pill">Search-space pruning</span><span class="pill">Genetic algorithms</span><span class="pill">Particle swarm</span><span class="pill">Tabu search</span><span class="pill">VRP / VRPTW</span></div>
-      <div class="skillcat reveal"><h4>Simulation, Stats &amp; Geospatial</h4><span class="pill">SUMO</span><span class="pill">VISSIM</span><span class="pill">k-fold cross-validation</span><span class="pill">Hypothesis testing</span><span class="pill">Multivariate analysis</span><span class="pill">TransCAD</span></div>
+      <div class="skillcat"><h3>Languages &amp; Data</h3><span class="pill">Python</span><span class="pill">pandas</span><span class="pill">NumPy</span><span class="pill">scikit-learn</span><span class="pill">Matplotlib / Seaborn</span><span class="pill">MATLAB</span><span class="pill">SQL</span><span class="pill">Git</span></div>
+      <div class="skillcat"><h3>Machine Learning</h3><span class="pill">TensorFlow / Keras</span><span class="pill">Deep learning (MLP)</span><span class="pill">Classification</span><span class="pill">Anomaly detection</span><span class="pill">Clustering (GMM)</span><span class="pill">ANFIS</span></div>
+      <div class="skillcat"><h3>Optimization &amp; OR</h3><span class="pill">Combinatorial optimization</span><span class="pill">Search-space pruning</span><span class="pill">Genetic algorithms</span><span class="pill">Particle swarm</span><span class="pill">Tabu search</span><span class="pill">VRP / VRPTW</span></div>
+      <div class="skillcat"><h3>Simulation, Stats &amp; Geospatial</h3><span class="pill">SUMO</span><span class="pill">VISSIM</span><span class="pill">k-fold cross-validation</span><span class="pill">Hypothesis testing</span><span class="pill">Multivariate analysis</span><span class="pill">TransCAD</span></div>
     </div>
   </div>
 </section>
 
 <section id="education">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-tag">Journey</div>
+    <div class="sec-head">
       <h2>Education</h2>
     </div>
     <div class="tl">
-      <div class="tl-item reveal"><div class="when">2022 — 2026</div><h4>Ph.D., Civil Engineering</h4><div class="where">McMaster University · Hamilton, Canada</div><div class="meta">Machine-learning / optimization focus · GPA 4.0 / 4.0</div></div>
-      <div class="tl-item reveal"><div class="when">2019 — 2022</div><h4>M.Phil., Transportation Planning &amp; Management</h4><div class="where">Hohai University · Nanjing, China</div><div class="meta">GPA 89.7 / 100 · Class rank 1 / 15</div></div>
-      <div class="tl-item reveal"><div class="when">2015 — 2019</div><h4>B.Eng., Traffic Engineering</h4><div class="where">Guilin University of Electronic Technology · Guilin, China</div><div class="meta">GPA 85.8 / 100 · Class rank 2 / 79</div></div>
+      <div class="tl-item"><div class="when">2022–2026</div><h3>Ph.D., Civil Engineering</h3><div class="where">McMaster University, Hamilton, Canada</div><div class="meta">Machine-learning / optimization focus, GPA 4.0/4.0</div></div>
+      <div class="tl-item"><div class="when">2019–2022</div><h3>M.Phil., Transportation Planning &amp; Management</h3><div class="where">Hohai University, Nanjing, China</div><div class="meta">GPA 89.7/100, class rank 1/15</div></div>
+      <div class="tl-item"><div class="when">2015–2019</div><h3>B.Eng., Traffic Engineering</h3><div class="where">Guilin University of Electronic Technology, Guilin, China</div><div class="meta">GPA 85.8/100, class rank 2/79</div></div>
     </div>
   </div>
 </section>
 
 <section id="contact">
   <div class="wrap">
-    <div class="contact-card reveal">
-      <div class="sec-tag" style="justify-content:center">Contact</div>
-      <h2>Let's connect</h2>
-      <p>I'm always glad to discuss machine learning, optimization, and sequential decision-making — or an interesting problem worth solving. Feel free to reach out.</p>
+    <div class="contact-card">
+      <h2>Contact</h2>
+      <p>I welcome questions about my research and ideas for collaboration in machine learning, optimization, and sequential decision-making.</p>
       <div class="socials" style="justify-content:center;margin-top:26px">
         <a href="mailto:gu1@mcmaster.ca" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
-        <a href="https://www.linkedin.com/in/thomas-gu-046637229/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 002.5 6a2.5 2.5 0 002.48 2.5A2.5 2.5 0 007.5 6 2.5 2.5 0 004.98 3.5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.4 8.65 22 11 22 14.1V21h-4v-6c0-1.43-.03-3.27-2-3.27-2 0-2.3 1.56-2.3 3.17V21h-4z"/></svg></a>
+        <a href="https://www.linkedin.com/in/thomas-yuhang-gu/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 002.5 6a2.5 2.5 0 002.48 2.5A2.5 2.5 0 007.5 6 2.5 2.5 0 004.98 3.5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.4 8.65 22 11 22 14.1V21h-4v-6c0-1.43-.03-3.27-2-3.27-2 0-2.3 1.56-2.3 3.17V21h-4z"/></svg></a>
         <a href="https://scholar.google.com/citations?user=7MYbphwAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2v3.3c0 1.7 3.1 3.5 7 3.5s7-1.8 7-3.5v-3.3l-7 3.8-7-3.8z"/></svg></a>
         <a href="https://github.com/ThomasGu1997" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10.1 10.1 0 0022 12.3C22 6.6 17.5 2 12 2z"/></svg></a>
       </div>
@@ -452,7 +439,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
 <footer>
   <div class="wrap">
-    <div>© <span id="yr"></span> Yuhang (Thomas) Gu · Markham, ON, Canada</div>
+    <div>© <span id="yr">2026</span> Yuhang (Thomas) Gu, Markham, ON, Canada</div>
     <div><a href="https://github.com/ThomasGu1997" target="_blank" rel="noopener" style="color:var(--muted)">github.com/ThomasGu1997</a></div>
   </div>
 </footer>
@@ -461,14 +448,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 document.getElementById('yr').textContent=new Date().getFullYear();
 const nav=document.getElementById('nav');
 addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const burger=document.getElementById('burger'),links=document.getElementById('navlinks');
 const setMenu=(o)=>{links.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)};
 burger.addEventListener('click',(e)=>{e.stopPropagation();setMenu(!links.classList.contains('open'))});
 links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
 document.addEventListener('click',(e)=>{if(!links.contains(e.target)&&!burger.contains(e.target))setMenu(false)});
-const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>
 </html>
